@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Artificial Intelligence & Cyber Security</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background: #f5f7fb;
+            color: #111827;
+        }
+
+        header {
+            width: 100%;
+            padding: 20px 8%;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            background: white;
+        }
+
+        .logo {
+            font-size: 22px;
+            font-weight: bold;
+            color: #2563eb;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #555;
+            margin-left: 25px;
+            font-size: 15px;
+        }
+
+        .login {
+            background: #2563eb;
+            color: white;
+            padding: 10px 20px;
+            border-radius: 8px;
+        }
+
+        .hero {
+            min-height: 600px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 60px 8%;
+            background: linear-gradient(135deg, #eef4ff, #ffffff);
+        }
+
+        .hero-text {
+            max-width: 550px;
+        }
+
+        .hero-text h1 {
+            font-size: 52px;
+            line-height: 1.1;
+            margin-bottom: 20px;
+        }
+
+        .hero-text h1 span {
+            color: #2563eb;
+        }
+
+        .hero-text p {
+            font-size: 18px;
+            color: #666;
+            line-height: 1.7;
+            margin-bottom: 30px;
+        }
+
+        .buttons a {
+            display: inline-block;
+            padding: 14px 25px;
+            border-radius: 8px;
+            text-decoration: none;
+            margin-right: 10px;
+        }
+
+        .primary {
+            background: #2563eb;
+            color: white;
+        }
+
+        .secondary {
+            border: 1px solid #2563eb;
+            color: #2563eb;
+        }
+
+        .hero-image {
+            width: 450px;
+            height: 350px;
+            border-radius: 25px;
+            background: linear-gradient(135deg, #172554, #2563eb);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            text-align: center;
+            padding: 30px;
+            box-shadow: 0 20px 50px rgba(0,0,0,0.15);
+        }
+
+        .hero-image h2 {
+            font-size: 30px;
+        }
+
+        .features {
+            padding: 70px 8%;
+            background: white;
+            text-align: center;
+        }
+
+        .features h2 {
+            font-size: 35px;
+            margin-bottom: 40px;
+        }
+
+        .cards {
+            display: flex;
+            justify-content: center;
+            gap: 25px;
+            flex-wrap: wrap;
+        }
+
+        .card {
+            width: 280px;
+            padding: 30px;
+            border-radius: 15px;
+            background: #f8fafc;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.06);
+        }
+
+        .card h3 {
+            margin: 15px 0;
+            color: #2563eb;
+        }
+
+        .card p {
+            color: #666;
+            line-height: 1.6;
+        }
+
+        footer {
+            padding: 25px;
+            text-align: center;
+            background: #111827;
+            color: white;
+        }
+
+        @media (max-width: 900px) {
+            .hero {
+                flex-direction: column;
+                text-align: center;
+                gap: 50px;
+            }
+
+            .hero-image {
+                width: 90%;
+            }
+
+            nav {
+                display: none;
+            }
+
+            .hero-text h1 {
+                font-size: 40px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">AI SECURITY</div>
+
+    <nav>
+        <a href="#">Home</a>
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#contact">Contact</a>
+        <a class="login" href="#">Login</a>
+    </nav>
+</header>
+
+<section class="hero">
+
+    <div class="hero-text">
+        <h1>
+            Artificial Intelligence
+            <span>& Cyber Security</span>
+        </h1>
+
+        <p>
+            Zamonaviy sun'iy intellekt texnologiyalari
+            yordamida ma'lumotlaringizni himoya qiling
+            va xavfsiz raqamli kelajakni yarating.
+        </p>
+
+        <div class="buttons">
+            <a href="#services" class="primary">Get Started</a>
+            <a href="#about" class="secondary">Learn More</a>
+        </div>
+    </div>
+
+    <div class="hero-image">
+        <div>
+            <h2>🤖 AI</h2>
+            <br>
+            <p>Cyber Security<br>Artificial Intelligence</p>
+        </div>
+    </div>
+
+</section>
+
+<section class="features" id="services">
+
+    <h2>Our Services</h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <h1>🤖</h1>
+            <h3>Artificial Intelligence</h3>
+            <p>
+                AI texnologiyalari yordamida
+                zamonaviy yechimlar yaratamiz.
+            </p>
+        </div>
+
+        <div class="card">
+            <h1>🔐</h1>
+            <h3>Cyber Security</h3>
+            <p>
+                Ma'lumotlar va tizimlarni
+                kiberhujumlardan himoya qilamiz.
+            </p>
+        </div>
+
+        <div class="card">
+            <h1>🛡️</h1>
+            <h3>Data Protection</h3>
+            <p>
+                Muhim ma'lumotlaringiz uchun
+                xavfsiz himoya tizimlari.
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+<section class="features" id="about">
+    <h2>About Us</h2>
+    <p>
+        Biz sun'iy intellekt va kiberxavfsizlik
+        texnologiyalarini birlashtiruvchi zamonaviy
+        platformamiz.
+    </p>
+</section>
+
+<footer id="contact">
+    © 2026 AI Security. All rights reserved.
+</footer>
+
+</body>
+</html>
